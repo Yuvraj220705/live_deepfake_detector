@@ -1,0 +1,38 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Archives & Temporary Files
+*.zip
+text.txt
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model Weights & Checkpoints
+*.h5
+*.pth
+*.pt
+*.keras
+*.onnx
+*.tflite
+*.ckpt
+new_model/output/checkpoints/
+
+# Generated Output Logs & Visualizations
+new_model/output/visualizations/
+new_model/output/indexing_progress.txt
+*.log
+
+# IDE & OS Files
+.vscode/
+.idea/
+.env
+*.db
+.DS_Store
+Thumbs.db

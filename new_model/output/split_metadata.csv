@@ -1,0 +1,13 @@
+video_path,label,split,category
+C:\Users\Shree\Downloads\Videos\Videos\Deepfake\007_132.mp4,1,train,Deepfake
+C:\Users\Shree\Downloads\Videos\Videos\Deepfake\029_048.mp4,1,test,Deepfake
+C:\Users\Shree\Downloads\Videos\Videos\Face2Face\002_006.mp4,1,train,Face2Face
+C:\Users\Shree\Downloads\Videos\Videos\Face2Face\006_002.mp4,1,train,Face2Face
+C:\Users\Shree\Downloads\Videos\Videos\Faceshifter\004_982.mp4,1,val,Faceshifter
+C:\Users\Shree\Downloads\Videos\Videos\Faceshifter\013_883.mp4,1,train,Faceshifter
+C:\Users\Shree\Downloads\Videos\Videos\FaceSwap\000_003.mp4,1,test,FaceSwap
+C:\Users\Shree\Downloads\Videos\Videos\FaceSwap\021_312.mp4,1,train,FaceSwap
+C:\Users\Shree\Downloads\Videos\Videos\NeuralText\015_919.mp4,1,test,NeuralText
+C:\Users\Shree\Downloads\Videos\Videos\NeuralText\028_068.mp4,1,train,NeuralText
+C:\Users\Shree\Downloads\Videos\Videos\Orignial\001.mp4,0,train,real
+C:\Users\Shree\Downloads\Videos\Videos\Orignial\004.mp4,0,val,real

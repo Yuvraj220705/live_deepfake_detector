@@ -1,0 +1,77 @@
+{
+  "dataset_root": "C:\\Users\\Shree\\Downloads\\archive\\FaceForensics++_C23",
+  "total_videos_processed": 7000,
+  "videos_skipped_or_corrupt": 0,
+  "total_sampled_frames": 666755,
+  "total_face_detections": 666755,
+  "face_detection_success_rate_pct": 100.0,
+  "total_valid_sequences": 56659,
+  "total_rejected_sequences": 0,
+  "split_sequence_counts": {
+    "train": 41172,
+    "val": 7161,
+    "test": 8326
+  },
+  "binary_class_counts": {
+    "REAL": 7878,
+    "FAKE": 48781,
+    "real_fake_ratio": 0.1615
+  },
+  "category_sequence_counts": {
+    "DeepFakeDetection": 13187,
+    "Deepfakes": 7876,
+    "Face2Face": 7878,
+    "FaceShifter": 7878,
+    "FaceSwap": 5981,
+    "NeuralTextures": 5981,
+    "original": 7878
+  },
+  "category_split_matrix": {
+    "DeepFakeDetection": {
+      "train": 9884,
+      "test": 1888,
+      "val": 1415
+    },
+    "Deepfakes": {
+      "train": 5674,
+      "test": 1160,
+      "val": 1042
+    },
+    "Face2Face": {
+      "train": 5676,
+      "test": 1160,
+      "val": 1042
+    },
+    "FaceShifter": {
+      "train": 5676,
+      "test": 1160,
+      "val": 1042
+    },
+    "FaceSwap": {
+      "train": 4293,
+      "test": 899,
+      "val": 789
+    },
+    "NeuralTextures": {
+      "train": 4293,
+      "test": 899,
+      "val": 789
+    },
+    "original": {
+      "train": 5676,
+      "test": 1160,
+      "val": 1042
+    }
+  },
+  "sequences_per_video": {
+    "avg": 8.09,
+    "min": 0,
+    "max": 35
+  },
+  "leakage_check_result": "PASS - Zero Leakage (Strict Video-Level Isolation Verified)",
+  "output_csv_files": {
+    "train": "C:\\live_deepfake_detector\\new_model\\output\\train_sequences.csv",
+    "val": "C:\\live_deepfake_detector\\new_model\\output\\val_sequences.csv",
+    "test": "C:\\live_deepfake_detector\\new_model\\output\\test_sequences.csv"
+  }
+}

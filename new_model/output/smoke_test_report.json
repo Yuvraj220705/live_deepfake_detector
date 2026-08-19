@@ -1,0 +1,169 @@
+{
+  "dataset_root": "C:\\Users\\Shree\\Downloads\\Videos\\Videos",
+  "config": {
+    "TARGET_FPS": 5,
+    "SEQUENCE_LENGTH": 20,
+    "SEQUENCE_STRIDE": 10,
+    "IMAGE_SIZE": 224,
+    "MIN_VALID_FACE_RATIO": 0.8
+  },
+  "videos_processed": 12,
+  "total_valid_sequences": 75,
+  "total_rejected_sequences": 0,
+  "per_video": [
+    {
+      "video": "Deepfake/007_132.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 505,
+      "source_fps": 25.0,
+      "sampled_frames": 101,
+      "face_detected": 101,
+      "valid_sequences": 9,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "Deepfake/029_048.mp4",
+      "label": "FAKE",
+      "split": "test",
+      "original_frames": 416,
+      "source_fps": 25.0,
+      "sampled_frames": 84,
+      "face_detected": 84,
+      "valid_sequences": 7,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "Face2Face/002_006.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 310,
+      "source_fps": 30.0,
+      "sampled_frames": 52,
+      "face_detected": 52,
+      "valid_sequences": 4,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "Face2Face/006_002.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 693,
+      "source_fps": 30.0,
+      "sampled_frames": 116,
+      "face_detected": 116,
+      "valid_sequences": 10,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "FaceSwap/000_003.mp4",
+      "label": "FAKE",
+      "split": "test",
+      "original_frames": 303,
+      "source_fps": 25.0,
+      "sampled_frames": 61,
+      "face_detected": 61,
+      "valid_sequences": 5,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "FaceSwap/021_312.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 428,
+      "source_fps": 30.0,
+      "sampled_frames": 72,
+      "face_detected": 72,
+      "valid_sequences": 6,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "Faceshifter/004_982.mp4",
+      "label": "FAKE",
+      "split": "val",
+      "original_frames": 309,
+      "source_fps": 25.0,
+      "sampled_frames": 62,
+      "face_detected": 62,
+      "valid_sequences": 5,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "Faceshifter/013_883.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 332,
+      "source_fps": 25.0,
+      "sampled_frames": 67,
+      "face_detected": 67,
+      "valid_sequences": 5,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "NeuralText/015_919.mp4",
+      "label": "FAKE",
+      "split": "test",
+      "original_frames": 437,
+      "source_fps": 30.0,
+      "sampled_frames": 73,
+      "face_detected": 73,
+      "valid_sequences": 6,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "NeuralText/028_068.mp4",
+      "label": "FAKE",
+      "split": "train",
+      "original_frames": 401,
+      "source_fps": 30.0,
+      "sampled_frames": 67,
+      "face_detected": 67,
+      "valid_sequences": 5,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "real/001.mp4",
+      "label": "REAL",
+      "split": "train",
+      "original_frames": 460,
+      "source_fps": 25.0,
+      "sampled_frames": 92,
+      "face_detected": 92,
+      "valid_sequences": 8,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    },
+    {
+      "video": "real/004.mp4",
+      "label": "REAL",
+      "split": "val",
+      "original_frames": 309,
+      "source_fps": 25.0,
+      "sampled_frames": 62,
+      "face_detected": 62,
+      "valid_sequences": 5,
+      "rejected_sequences": 0,
+      "rejection_reasons": []
+    }
+  ],
+  "categories_with_valid_seq": [
+    "Deepfake",
+    "Face2Face",
+    "FaceSwap",
+    "Faceshifter",
+    "NeuralText",
+    "real"
+  ],
+  "split_metadata": "C:\\live_deepfake_detector\\new_model\\output\\split_metadata.csv",
+  "visualizations_dir": "C:\\live_deepfake_detector\\new_model\\output\\visualizations"
+}

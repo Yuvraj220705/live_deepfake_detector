@@ -1,0 +1,74 @@
+[
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Deepfake\\007_132.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "Deepfake"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Deepfake\\029_048.mp4",
+    "label": 1,
+    "split": "test",
+    "category": "Deepfake"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Face2Face\\002_006.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "Face2Face"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Face2Face\\006_002.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "Face2Face"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Faceshifter\\004_982.mp4",
+    "label": 1,
+    "split": "val",
+    "category": "Faceshifter"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Faceshifter\\013_883.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "Faceshifter"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\FaceSwap\\000_003.mp4",
+    "label": 1,
+    "split": "test",
+    "category": "FaceSwap"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\FaceSwap\\021_312.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "FaceSwap"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\NeuralText\\015_919.mp4",
+    "label": 1,
+    "split": "test",
+    "category": "NeuralText"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\NeuralText\\028_068.mp4",
+    "label": 1,
+    "split": "train",
+    "category": "NeuralText"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Orignial\\001.mp4",
+    "label": 0,
+    "split": "train",
+    "category": "real"
+  },
+  {
+    "video_path": "C:\\Users\\Shree\\Downloads\\Videos\\Videos\\Orignial\\004.mp4",
+    "label": 0,
+    "split": "val",
+    "category": "real"
+  }
+]

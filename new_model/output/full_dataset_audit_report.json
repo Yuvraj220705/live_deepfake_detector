@@ -1,0 +1,326 @@
+{
+  "dataset_root": "C:\\Users\\Shree\\Downloads\\archive\\FaceForensics++_C23",
+  "total_categories": 7,
+  "total_videos": 7000,
+  "extensions": [
+    ".mp4"
+  ],
+  "unreadable_videos": 0,
+  "fps": {
+    "min": 15.0,
+    "max": 60.0,
+    "most_common": [
+      [
+        30.0,
+        2880
+      ],
+      [
+        25.0,
+        2874
+      ],
+      [
+        24.0,
+        1150
+      ],
+      [
+        60.0,
+        42
+      ],
+      [
+        15.0,
+        24
+      ]
+    ]
+  },
+  "resolution": {
+    "unique_count": 36,
+    "most_common": [
+      [
+        [
+          1280,
+          720
+        ],
+        1950
+      ],
+      [
+        [
+          1920,
+          1080
+        ],
+        1738
+      ],
+      [
+        [
+          640,
+          480
+        ],
+        1724
+      ],
+      [
+        [
+          854,
+          480
+        ],
+        392
+      ],
+      [
+        [
+          656,
+          480
+        ],
+        264
+      ]
+    ]
+  },
+  "duration": {
+    "min_sec": 0.20833333333333334,
+    "max_sec": 72.56,
+    "mean_sec": 19.32550232621784,
+    "median_sec": 16.5
+  },
+  "splits": {
+    "train_unique_ids": 720,
+    "val_unique_ids": 140,
+    "test_unique_ids": 140,
+    "duplicate_ids_across_splits": 0,
+    "train_total_videos": 5040,
+    "val_total_videos": 980,
+    "test_total_videos": 980
+  },
+  "per_category_stats": {
+    "DeepFakeDetection": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          24.0,
+          1000
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            1920,
+            1080
+          ],
+          1000
+        ]
+      ],
+      "dur_range": [
+        0.21,
+        67.5
+      ],
+      "dur_mean": 30.57
+    },
+    "Deepfakes": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ],
+        [
+          [
+            640,
+            480
+          ],
+          257
+        ]
+      ],
+      "dur_range": [
+        5.6,
+        72.56
+      ],
+      "dur_mean": 18.72
+    },
+    "Face2Face": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            640,
+            480
+          ],
+          348
+        ],
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ]
+      ],
+      "dur_range": [
+        5.07,
+        72.56
+      ],
+      "dur_mean": 18.72
+    },
+    "FaceShifter": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ],
+        [
+          [
+            640,
+            480
+          ],
+          257
+        ]
+      ],
+      "dur_range": [
+        5.07,
+        72.56
+      ],
+      "dur_mean": 18.72
+    },
+    "FaceSwap": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ],
+        [
+          [
+            640,
+            480
+          ],
+          257
+        ]
+      ],
+      "dur_range": [
+        5.07,
+        41.52
+      ],
+      "dur_mean": 14.92
+    },
+    "NeuralTextures": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            640,
+            480
+          ],
+          348
+        ],
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ]
+      ],
+      "dur_range": [
+        5.07,
+        41.52
+      ],
+      "dur_mean": 14.92
+    },
+    "original": {
+      "total": 1000,
+      "unreadable": 0,
+      "fps_modes": [
+        [
+          30.0,
+          480
+        ],
+        [
+          25.0,
+          479
+        ]
+      ],
+      "res_modes": [
+        [
+          [
+            1280,
+            720
+          ],
+          325
+        ],
+        [
+          [
+            640,
+            480
+          ],
+          257
+        ]
+      ],
+      "dur_range": [
+        5.07,
+        72.56
+      ],
+      "dur_mean": 18.72
+    }
+  }
+}
